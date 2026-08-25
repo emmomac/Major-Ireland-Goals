@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ireland Goals — Major Tournament Finals</title>
+<meta name="description" content="Ireland's greatest goals at major football tournaments — Euro 88 to today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="#top">IRELAND<span>GOALS</span></a>
+    <nav class="tournament-nav" id="tournament-nav" aria-label="Filter by tournament">
+      <button class="nav-pill is-active" data-filter="all">All</button>
+      <!-- populated by JS from data -->
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Every goal, every finals, since 1988</p>
+      <h1>The nation holds its breath.</h1>
+      <p class="hero-sub">A matchday programme for the goals Ireland scored at major tournament finals — who scored, when, where, and what it meant.</p>
+    </div>
+    <div class="hero-stub" aria-hidden="true">
+      <span>ADMIT ONE</span>
+      <span class="hero-stub-dot">●</span>
+      <span>STANDING</span>
+    </div>
+  </section>
+
+  <section class="board" id="goals">
+    <div class="wrap">
+      <div class="board-head">
+        <h2>The Goals</h2>
+        <p class="board-count"><span id="goal-count">0</span> goals on record</p>
+      </div>
+      <div class="grid" id="goal-grid">
+        <!-- goal stub cards injected by JS -->
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>Built by a fan, for fans. Not affiliated with the FAI or UEFA.</p>
+    <p class="footer-scoreline">CON <span>ANIMÓ</span></p>
+  </div>
+</footer>
+
+<script src="goals-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
