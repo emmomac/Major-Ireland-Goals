@@ -1,9 +1,12 @@
 // IRELAND GOALS — data file
+// Every goal scored by the Republic of Ireland at a major tournament finals
+// (UEFA European Championship & FIFA World Cup), 1988–2016.
 // Add a new goal by copying an object below and filling in the fields.
 // "watchQuery" opens a YouTube search for that goal (safe placeholder —
 // swap it for a real "watchUrl" with a specific video link once you find one).
 
 const GOALS = [
+  // ---------- UEFA EURO 1988 ----------
   {
     id: "houghton-england-88",
     scorer: "Ray Houghton",
@@ -28,6 +31,8 @@ const GOALS = [
     attendance: "38,308",
     watchQuery: "Ronnie Whelan volley Soviet Union 1988"
   },
+
+  // ---------- ITALIA 90 ----------
   {
     id: "sheedy-england-90",
     scorer: "Kevin Sheedy",
@@ -52,6 +57,8 @@ const GOALS = [
     attendance: "34,090",
     watchQuery: "Niall Quinn goal Netherlands 1990 World Cup"
   },
+
+  // ---------- USA 94 ----------
   {
     id: "houghton-italy-94",
     scorer: "Ray Houghton",
@@ -65,6 +72,20 @@ const GOALS = [
     watchQuery: "Ray Houghton goal Italy 1994 World Cup"
   },
   {
+    id: "aldridge-mexico-94",
+    scorer: "John Aldridge",
+    minute: "84",
+    opponent: "Mexico",
+    tournament: "USA 94",
+    date: "24 June 1994",
+    result: "Mexico 2–1 Republic of Ireland",
+    venue: "Citrus Bowl, Orlando",
+    attendance: "60,790",
+    watchQuery: "John Aldridge goal Mexico 1994 World Cup"
+  },
+
+  // ---------- 2002 WORLD CUP ----------
+  {
     id: "holland-cameroon-02",
     scorer: "Matt Holland",
     minute: "52",
@@ -72,32 +93,120 @@ const GOALS = [
     tournament: "2002 World Cup",
     date: "1 June 2002",
     result: "Republic of Ireland 1–1 Cameroon",
-    venue: "Big Swan Stadium, Niigata",
-    attendance: "38,571",
+    venue: "Niigata Big Swan Stadium",
+    attendance: "33,679",
     watchQuery: "Matt Holland goal Cameroon 2002 World Cup"
   },
   {
     id: "keane-germany-02",
     scorer: "Robbie Keane",
-    minute: "90+1",
+    minute: "90+2",
     opponent: "Germany",
     tournament: "2002 World Cup",
     date: "5 June 2002",
     result: "Germany 1–1 Republic of Ireland",
-    venue: "Ibaraki Stadium, Kashima",
-    attendance: "38,211",
+    venue: "Kashima Stadium, Ibaraki",
+    attendance: "35,854",
     watchQuery: "Robbie Keane last minute equaliser Germany 2002"
+  },
+  {
+    id: "keane-saudi-02",
+    scorer: "Robbie Keane",
+    minute: "7",
+    opponent: "Saudi Arabia",
+    tournament: "2002 World Cup",
+    date: "11 June 2002",
+    result: "Republic of Ireland 3–0 Saudi Arabia",
+    venue: "International Stadium, Yokohama",
+    attendance: "65,320",
+    watchQuery: "Robbie Keane goal Saudi Arabia 2002 World Cup"
+  },
+  {
+    id: "breen-saudi-02",
+    scorer: "Gary Breen",
+    minute: "61",
+    opponent: "Saudi Arabia",
+    tournament: "2002 World Cup",
+    date: "11 June 2002",
+    result: "Republic of Ireland 3–0 Saudi Arabia",
+    venue: "International Stadium, Yokohama",
+    attendance: "65,320",
+    watchQuery: "Gary Breen goal Saudi Arabia 2002 World Cup"
+  },
+  {
+    id: "duff-saudi-02",
+    scorer: "Damien Duff",
+    minute: "87",
+    opponent: "Saudi Arabia",
+    tournament: "2002 World Cup",
+    date: "11 June 2002",
+    result: "Republic of Ireland 3–0 Saudi Arabia",
+    venue: "International Stadium, Yokohama",
+    attendance: "65,320",
+    watchQuery: "Damien Duff goal Saudi Arabia 2002 World Cup"
   },
   {
     id: "keane-spain-02",
     scorer: "Robbie Keane (pen.)",
-    minute: "90+2",
+    minute: "90",
     opponent: "Spain",
     tournament: "2002 World Cup",
     date: "16 June 2002",
     result: "Spain 1–1 Republic of Ireland (Spain won on pens)",
     venue: "Suwon World Cup Stadium",
-    attendance: "37,320",
+    attendance: "38,926",
     watchQuery: "Robbie Keane penalty Spain 2002 World Cup"
+  },
+
+  // ---------- UEFA EURO 2012 ----------
+  {
+    id: "stledger-croatia-12",
+    scorer: "Sean St Ledger",
+    minute: "19",
+    opponent: "Croatia",
+    tournament: "UEFA Euro 2012",
+    date: "10 June 2012",
+    result: "Republic of Ireland 1–3 Croatia",
+    venue: "Municipal Stadium, Poznań",
+    attendance: "43,200",
+    watchQuery: "Sean St Ledger goal Croatia Euro 2012"
+  },
+
+  // ---------- UEFA EURO 2016 ----------
+  {
+    id: "hoolahan-sweden-16",
+    scorer: "Wes Hoolahan",
+    minute: "48",
+    opponent: "Sweden",
+    tournament: "UEFA Euro 2016",
+    date: "13 June 2016",
+    result: "Republic of Ireland 1–1 Sweden",
+    venue: "Stade de France, Paris",
+    attendance: "73,419",
+    watchQuery: "Wes Hoolahan goal Sweden Euro 2016"
+  },
+  {
+    id: "brady-italy-16",
+    scorer: "Robbie Brady",
+    minute: "85",
+    opponent: "Italy",
+    tournament: "UEFA Euro 2016",
+    date: "22 June 2016",
+    result: "Republic of Ireland 1–0 Italy",
+    venue: "Stade Pierre-Mauroy, Lille",
+    attendance: "44,268",
+    watchQuery: "Robbie Brady header Italy Euro 2016"
+  },
+  {
+    id: "brady-france-16",
+    scorer: "Robbie Brady (pen.)",
+    minute: "2",
+    opponent: "France",
+    tournament: "UEFA Euro 2016",
+    date: "26 June 2016",
+    result: "France 2–1 Republic of Ireland",
+    venue: "Groupama Stadium, Lyon",
+    attendance: "56,279",
+    watchQuery: "Robbie Brady penalty France Euro 2016"
   }
 ];
