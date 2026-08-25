@@ -1,9 +1,9 @@
 // IRELAND GOALS — data file
 // Every goal scored by the Republic of Ireland at a major tournament finals
 // (UEFA European Championship & FIFA World Cup), 1988–2016.
+// "watchUrl" is a specific sourced clip. Where none was found, "watchQuery"
+// falls back to a YouTube search instead (see script.js).
 // Add a new goal by copying an object below and filling in the fields.
-// "watchQuery" opens a YouTube search for that goal (safe placeholder —
-// swap it for a real "watchUrl" with a specific video link once you find one).
 
 const GOALS = [
   // ---------- UEFA EURO 1988 ----------
@@ -17,7 +17,7 @@ const GOALS = [
     result: "England 0–1 Republic of Ireland",
     venue: "Neckarstadion, Stuttgart",
     attendance: "51,373",
-    watchQuery: "Ray Houghton goal England 1988"
+    watchUrl: "https://www.youtube.com/watch?v=4Ib5q_KTO7A"
   },
   {
     id: "whelan-ussr-88",
@@ -29,7 +29,7 @@ const GOALS = [
     result: "Republic of Ireland 1–1 Soviet Union",
     venue: "Niedersachsenstadion, Hanover",
     attendance: "38,308",
-    watchQuery: "Ronnie Whelan volley Soviet Union 1988"
+    watchUrl: "https://www.youtube.com/watch?v=pJzloT3t4ms"
   },
 
   // ---------- ITALIA 90 ----------
@@ -43,7 +43,7 @@ const GOALS = [
     result: "England 1–1 Republic of Ireland",
     venue: "Stadio Sant'Elia, Cagliari",
     attendance: "35,238",
-    watchQuery: "Kevin Sheedy goal England 1990 World Cup"
+    watchUrl: "https://www.youtube.com/watch?v=QPpEeV0Xzfo"
   },
   {
     id: "quinn-netherlands-90",
@@ -55,7 +55,7 @@ const GOALS = [
     result: "Republic of Ireland 1–1 Netherlands",
     venue: "Stadio La Favorita, Palermo",
     attendance: "34,090",
-    watchQuery: "Niall Quinn goal Netherlands 1990 World Cup"
+    watchUrl: "https://www.youtube.com/watch?v=Zux93NfUoy0"
   },
 
   // ---------- USA 94 ----------
@@ -69,7 +69,7 @@ const GOALS = [
     result: "Republic of Ireland 1–0 Italy",
     venue: "Giants Stadium, New Jersey",
     attendance: "74,624",
-    watchQuery: "Ray Houghton goal Italy 1994 World Cup"
+    watchUrl: "https://www.youtube.com/watch?v=vGQplbF_akc"
   },
   {
     id: "aldridge-mexico-94",
@@ -81,7 +81,7 @@ const GOALS = [
     result: "Mexico 2–1 Republic of Ireland",
     venue: "Citrus Bowl, Orlando",
     attendance: "60,790",
-    watchQuery: "John Aldridge goal Mexico 1994 World Cup"
+    watchUrl: "https://www.youtube.com/watch?v=viL7dGd9tmk"
   },
 
   // ---------- 2002 WORLD CUP ----------
@@ -95,7 +95,7 @@ const GOALS = [
     result: "Republic of Ireland 1–1 Cameroon",
     venue: "Niigata Big Swan Stadium",
     attendance: "33,679",
-    watchQuery: "Matt Holland goal Cameroon 2002 World Cup"
+    watchUrl: "https://www.youtube.com/watch?v=J9pYT3KCYOc"
   },
   {
     id: "keane-germany-02",
@@ -107,7 +107,7 @@ const GOALS = [
     result: "Germany 1–1 Republic of Ireland",
     venue: "Kashima Stadium, Ibaraki",
     attendance: "35,854",
-    watchQuery: "Robbie Keane last minute equaliser Germany 2002"
+    watchUrl: "https://www.youtube.com/watch?v=XsLzoWizARc"
   },
   {
     id: "keane-saudi-02",
@@ -119,7 +119,7 @@ const GOALS = [
     result: "Republic of Ireland 3–0 Saudi Arabia",
     venue: "International Stadium, Yokohama",
     attendance: "65,320",
-    watchQuery: "Robbie Keane goal Saudi Arabia 2002 World Cup"
+    watchUrl: "https://www.youtube.com/watch?v=9TUH8mi4Rfk"
   },
   {
     id: "breen-saudi-02",
@@ -131,7 +131,7 @@ const GOALS = [
     result: "Republic of Ireland 3–0 Saudi Arabia",
     venue: "International Stadium, Yokohama",
     attendance: "65,320",
-    watchQuery: "Gary Breen goal Saudi Arabia 2002 World Cup"
+    watchUrl: "https://www.youtube.com/watch?v=j-4XJNVZmMU"
   },
   {
     id: "duff-saudi-02",
@@ -143,7 +143,7 @@ const GOALS = [
     result: "Republic of Ireland 3–0 Saudi Arabia",
     venue: "International Stadium, Yokohama",
     attendance: "65,320",
-    watchQuery: "Damien Duff goal Saudi Arabia 2002 World Cup"
+    watchUrl: "https://www.youtube.com/watch?v=gto2OFOlWfM"
   },
   {
     id: "keane-spain-02",
@@ -155,7 +155,7 @@ const GOALS = [
     result: "Spain 1–1 Republic of Ireland (Spain won on pens)",
     venue: "Suwon World Cup Stadium",
     attendance: "38,926",
-    watchQuery: "Robbie Keane penalty Spain 2002 World Cup"
+    watchUrl: "https://www.youtube.com/watch?v=pt5uUkxCx5g"
   },
 
   // ---------- UEFA EURO 2012 ----------
@@ -169,6 +169,7 @@ const GOALS = [
     result: "Republic of Ireland 1–3 Croatia",
     venue: "Municipal Stadium, Poznań",
     attendance: "43,200",
+    // No standalone clip found — falls back to a YouTube search.
     watchQuery: "Sean St Ledger goal Croatia Euro 2012"
   },
 
@@ -183,7 +184,7 @@ const GOALS = [
     result: "Republic of Ireland 1–1 Sweden",
     venue: "Stade de France, Paris",
     attendance: "73,419",
-    watchQuery: "Wes Hoolahan goal Sweden Euro 2016"
+    watchUrl: "https://www.youtube.com/watch?v=sxtTw1YFJ5Q"
   },
   {
     id: "brady-italy-16",
@@ -195,7 +196,7 @@ const GOALS = [
     result: "Republic of Ireland 1–0 Italy",
     venue: "Stade Pierre-Mauroy, Lille",
     attendance: "44,268",
-    watchQuery: "Robbie Brady header Italy Euro 2016"
+    watchUrl: "https://www.youtube.com/watch?v=nvl3_bXclW0"
   },
   {
     id: "brady-france-16",
@@ -207,6 +208,6 @@ const GOALS = [
     result: "France 2–1 Republic of Ireland",
     venue: "Groupama Stadium, Lyon",
     attendance: "56,279",
-    watchQuery: "Robbie Brady penalty France Euro 2016"
+    watchUrl: "https://www.youtube.com/watch?v=aJWSiK_dPGE"
   }
 ];
