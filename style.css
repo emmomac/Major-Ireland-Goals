@@ -1,0 +1,360 @@
+/* ============================================
+   TOKENS
+   ============================================ */
+:root {
+  --paper:       #F1EEE3;
+  --paper-raise: #FBFAF5;
+  --ink:         #1A1D18;
+  --ink-soft:    #565B4E;
+  --green-deep:  #0B5D34;
+  --green:       #1C9456;
+  --gold:        #C79A3E;
+  --line:        #CDC6AF;
+
+  --display: "Fraunces", ui-serif, Georgia, serif;
+  --body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --wrap: 1180px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap {
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+a { color: inherit; }
+
+:focus-visible {
+  outline: 2.5px solid var(--green-deep);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* ============================================
+   HEADER
+   ============================================ */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.wordmark {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 20px;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.wordmark span { color: var(--green-deep); }
+
+.tournament-nav {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  overflow-x: auto;
+}
+
+.nav-pill {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border: 1px solid var(--line);
+  background: var(--paper-raise);
+  color: var(--ink-soft);
+  border-radius: 100px;
+  padding: 7px 14px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.nav-pill:hover { border-color: var(--green); color: var(--green-deep); }
+.nav-pill.is-active {
+  background: var(--green-deep);
+  border-color: var(--green-deep);
+  color: var(--paper-raise);
+}
+
+/* ============================================
+   HERO
+   ============================================ */
+.hero {
+  position: relative;
+  padding: 96px 0 72px;
+  overflow: hidden;
+}
+
+.hero-inner { max-width: 760px; }
+
+.eyebrow {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--green-deep);
+  margin: 0 0 18px;
+}
+
+.hero h1 {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: clamp(36px, 5.2vw, 62px);
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  margin: 0 0 22px;
+}
+
+.hero-sub {
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  max-width: 52ch;
+  margin: 0;
+}
+
+.hero-stub {
+  position: absolute;
+  right: 32px;
+  top: 50%;
+  transform: translateY(-50%) rotate(6deg);
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  color: var(--gold);
+  border: 1.5px dashed var(--gold);
+  border-radius: 10px;
+  padding: 22px 10px;
+  writing-mode: vertical-rl;
+}
+.hero-stub-dot { writing-mode: horizontal-tb; font-size: 8px; }
+
+@media (min-width: 900px) {
+  .hero-stub { display: flex; }
+}
+
+/* ============================================
+   BOARD / GRID
+   ============================================ */
+.board { padding: 8px 0 96px; }
+
+.board-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 14px;
+  margin-bottom: 36px;
+}
+
+.board-head h2 {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 26px;
+  margin: 0;
+}
+
+.board-count {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  margin: 0;
+}
+.board-count span { color: var(--green-deep); font-weight: 600; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 22px;
+}
+
+/* ============================================
+   STUB CARD (signature element)
+   ============================================ */
+.stub {
+  display: flex;
+  background: var(--paper-raise);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  box-shadow: 0 1px 0 rgba(26,29,24,0.03);
+  overflow: hidden;
+  animation: rise 0.5s ease both;
+  animation-delay: calc(var(--i, 0) * 45ms);
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.stub-main {
+  flex: 1;
+  padding: 22px 20px;
+  min-width: 0;
+}
+
+.stub-tournament {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--green-deep);
+  margin: 0 0 10px;
+}
+
+.stub-scorer {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 21px;
+  line-height: 1.15;
+  margin: 0 0 6px;
+}
+
+.stub-vs {
+  font-size: 14px;
+  color: var(--ink-soft);
+  margin: 0 0 14px;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.stub-minute {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  border-radius: 3px;
+  padding: 1px 6px;
+}
+
+.stub-result {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 500;
+  margin: 0 0 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px dashed var(--line);
+}
+
+.stub-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12.5px;
+  color: var(--ink-soft);
+}
+
+/* perforation between main stub and the tear-off "watch" tab */
+.stub-perf {
+  width: 0;
+  border-left: 1.5px dashed var(--line);
+  position: relative;
+}
+.stub-perf::before, .stub-perf::after {
+  content: "";
+  position: absolute;
+  left: -8px;
+  width: 16px;
+  height: 16px;
+  background: var(--paper);
+  border-radius: 50%;
+}
+.stub-perf::before { top: -8px; }
+.stub-perf::after { bottom: -8px; }
+
+.stub-side {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 18px;
+  background: var(--green-deep);
+}
+
+.stub-watch {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--paper-raise);
+  text-decoration: none;
+  padding: 14px 0;
+  transition: color 0.15s ease;
+}
+.stub-watch:hover { color: var(--gold); }
+.stub-watch svg { transform: rotate(90deg); flex-shrink: 0; }
+
+/* ============================================
+   FOOTER
+   ============================================ */
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 28px 0 40px;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.footer-scoreline {
+  font-family: var(--mono);
+  letter-spacing: 0.08em;
+}
+.footer-scoreline span { color: var(--green-deep); }
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 560px) {
+  .wrap { padding: 0 20px; }
+  .hero { padding: 64px 0 48px; }
+  .stub { flex-direction: row; }
+  .stub-main { padding: 18px 16px; }
+}
